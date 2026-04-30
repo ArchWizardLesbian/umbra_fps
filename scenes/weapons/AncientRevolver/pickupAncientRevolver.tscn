@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bfdl3bulqtw67"]
+
+[ext_resource type="PackedScene" uid="uid://citi34mmb7o4b" path="res://resources/models/ancientRevolver.glb" id="1_1o7hi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m100j"]
+size = Vector3(3.4067383, 1.3223877, 5.6013794)
+
+[node name="AncientRevolver" type="RigidBody3D" unique_id=398018624]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1859294045]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.14658076, 0.35849848, 0.044550657)
+shape = SubResource("BoxShape3D_m100j")
+
+[node name="ancientRevolver" parent="." unique_id=771708185 instance=ExtResource("1_1o7hi")]
+transform = Transform3D(-8.742278e-09, -0.2, 0, 0.2, -8.742278e-09, 0, 0, 0, 0.2, -0.17044467, 0.3483522, -0.026089907)
