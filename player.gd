@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 
-const SPEED = 3.5
+const SPEED = 2.35
 const JUMP_VELOCITY = 5.5
 const MOUSE_SENSITIVITY = 0.002
 
@@ -32,6 +32,7 @@ func _physics_process(delta: float) -> void:
 func _input(event):
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		rotate_y(-event.relative.x * MOUSE_SENSITIVITY)
+		$playerEyes.rotate_x(-event.relative.y * MOUSE_SENSITIVITY)
 	if event.is_action_released("menuButton"):
 		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
