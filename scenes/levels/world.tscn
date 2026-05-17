@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bxfa5mg2awwu7" path="res://scenes/characters/player.tscn" id="1_7k8c1"]
 [ext_resource type="PackedScene" uid="uid://cgkkn41i5m54c" path="res://scenes/objects/floor.tscn" id="2_lfyvx"]
-[ext_resource type="PackedScene" uid="uid://bfdl3bulqtw67" path="res://scenes/weapons/AncientRevolver/pickupAncientRevolver.tscn" id="3_lfyvx"]
+[ext_resource type="PackedScene" uid="uid://5ochirtkedpn" path="res://scenes/objects/staircase.tscn" id="3_lfyvx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_f3sb7"]
 sky_top_color = Color(0.23697028, 0.49155104, 0.54006565, 1)
@@ -36,24 +36,34 @@ directional_shadow_max_distance = 90.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0036211014, 2.4310582, 5.8729906)
 
 [node name="floor" parent="." unique_id=702283824 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6)
 
-[node name="floor2" parent="." unique_id=212547273 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -126.278, -0.007, 0)
+[node name="floor2" parent="." unique_id=831242514 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.7)
 
-[node name="floor3" parent="." unique_id=2053256569 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -64.1658, -3.8601751, 0.21873474)
+[node name="floor3" parent="." unique_id=47601836 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0.6)
 
-[node name="floor4" parent="." unique_id=239946937 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(7, 0, 0, 0, 6.8559933, 1.4125715, 0, -1.4125715, 6.8559933, -65.78834, -11.363417, 1.0167418)
+[node name="floor4" parent="." unique_id=978544037 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 16.7)
 
-[node name="floor5" parent="." unique_id=648314018 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(16, 0, 0, 0, 16, 0, 0, 0, 16, -64.482, 0.361, 185.205)
+[node name="floor5" parent="." unique_id=468219507 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 1.1535194, -6.8081536)
 
-[node name="floor6" parent="." unique_id=959489147 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(9, 0, 0, 0, 9, 0, 0, 0, 9, -64.482, 4.1582947, 185.205)
+[node name="floor6" parent="." unique_id=1345307270 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.983452, 3.5588024, -14.877774)
 
-[node name="floor7" parent="." unique_id=1085908376 instance=ExtResource("2_lfyvx")]
-transform = Transform3D(5, 0, 0, 0, -2.1855695e-07, -5, 0, 5, -2.1855695e-07, -64.482, 42.321507, 191.17958)
+[node name="floor7" parent="." unique_id=1766663687 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.628761, 3.5588024, -14.877774)
 
-[node name="AncientRevolver" parent="." unique_id=398018624 instance=ExtResource("3_lfyvx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.878403, 14.682308, 67.276146)
+[node name="floor8" parent="." unique_id=1150495835 instance=ExtResource("2_lfyvx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.628761, 9.493588, -14.877774)
+
+[node name="stairs" parent="." unique_id=425715889 instance=ExtResource("3_lfyvx")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 15.830662, 1.0424292, 2.3118296)
+
+[node name="stairs2" parent="." unique_id=1022379417 instance=ExtResource("3_lfyvx")]
+transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, -1.1714973, 3.1924775, -4.2781653)
+
+[node name="stairs3" parent="." unique_id=1428477526 instance=ExtResource("3_lfyvx")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -7.770633, 8.895479, -17.88045)

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://5ochirtkedpn"]
+
+[ext_resource type="PackedScene" uid="uid://d1qa3d6lle17a" path="res://resources/models/staircase.glb" id="1_f4b65"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_f4b65"]
+points = PackedVector3Array(2.4, 0, 0, 0, 1.2, 0, 0, 0, 0, 0, 0, 2, 0, 1.2, 2, 2.4, 0, 2)
+
+[node name="stairs" type="StaticBody3D" unique_id=702283824]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 1.5615516, 8.746701, 0.020736456)
+
+[node name="stairHitbox" type="CollisionShape3D" parent="." unique_id=2059986326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1972338, -1.1003838, -1.0062058)
+shape = SubResource("ConvexPolygonShape3D_f4b65")
+debug_color = Color(1, 1, 1, 0.99215686)
+
+[node name="staircase" parent="." unique_id=149284747 instance=ExtResource("1_f4b65")]
+transform = Transform3D(1.2000002, 0, 0, 0, 0.8, 0, 0, 0, 1, 0, -0.4805802, 0)

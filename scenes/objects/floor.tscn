@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cgkkn41i5m54c"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_f3sb7"]
-size = Vector3(16.043552, 0.5001221, 16.122545)
+size = Vector3(16.043552, 0.6845093, 16.176254)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_57x2y"]
 albedo_color = Color(0.38556665, 0.3620628, 0.34391272, 1)
@@ -12,10 +12,9 @@ roughness = 0.7
 material = SubResource("StandardMaterial3D_57x2y")
 
 [node name="floor" type="StaticBody3D" unique_id=702283824]
-transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 0, 0, 0)
 
 [node name="floorHitbox" type="CollisionShape3D" parent="." unique_id=2059986326]
-transform = Transform3D(1, 0, 0, 0, 1.1192145, 0, 0, 0, 1, 0, -0.3240013, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.41458738, 0)
 shape = SubResource("BoxShape3D_f3sb7")
 debug_color = Color(1, 1, 1, 0.99215686)
 
