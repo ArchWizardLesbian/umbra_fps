@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bxfa5mg2awwu7"]
 
-[ext_resource type="Script" uid="uid://ba4ttw1ysbbmy" path="res://player.gd" id="1_rp718"]
+[ext_resource type="Script" uid="uid://cmd43behaopv1" path="res://scenes/abstract/movementcomponent.gd" id="2_76oj4"]
+[ext_resource type="Script" uid="uid://cbstk4kyvh5vo" path="res://scenes/abstract/moveinputcomponent.gd" id="2_yewv4"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gv5m4"]
 height = 2.0009766
@@ -10,7 +11,6 @@ height = 2.0009766
 [sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_rp718"]
 
 [node name="player" type="CharacterBody3D" unique_id=1639938399]
-script = ExtResource("1_rp718")
 
 [node name="playerHitbox" type="CollisionShape3D" parent="." unique_id=1343832222]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00048828125, 0)
@@ -39,3 +39,13 @@ shape = SubResource("SeparationRayShape3D_rp718")
 [node name="ray4" type="CollisionShape3D" parent="." unique_id=965216828]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.6, 0, 0.6)
 shape = SubResource("SeparationRayShape3D_rp718")
+
+[node name="MovementComponent" type="Node" parent="." unique_id=1194333044 node_paths=PackedStringArray("actor")]
+script = ExtResource("2_76oj4")
+actor = NodePath("..")
+metadata/_custom_type_script = "uid://cmd43behaopv1"
+
+[node name="MovementInputComponent" type="Node" parent="." unique_id=155372062 node_paths=PackedStringArray("move_comp")]
+script = ExtResource("2_yewv4")
+move_comp = NodePath("../MovementComponent")
+metadata/_custom_type_script = "uid://cbstk4kyvh5vo"
