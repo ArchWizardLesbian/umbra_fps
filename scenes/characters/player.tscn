@@ -48,4 +48,6 @@ metadata/_custom_type_script = "uid://cmd43behaopv1"
 [node name="MovementInputComponent" type="Node" parent="." unique_id=155372062 node_paths=PackedStringArray("move_comp")]
 script = ExtResource("2_yewv4")
 move_comp = NodePath("../MovementComponent")
+speed_mult = 20.0
+jump_mult = 20.0
 metadata/_custom_type_script = "uid://cbstk4kyvh5vo"
